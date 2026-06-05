@@ -1,0 +1,74 @@
+[
+  {
+    "document_id": "doc-codif-001",
+    "file_name": "1.-BROCHURE-GENERALE-CODIF-SP-20250318.pdf",
+    "status": "ok",
+    "pages": 74,
+    "text_length": 66493,
+    "chunks": 55
+  },
+  {
+    "document_id": "doc-indyk-001",
+    "file_name": "3.-Flyer-INDYK-OILS-20250609.pdf",
+    "status": "ok",
+    "pages": 4,
+    "text_length": 3295,
+    "chunks": 3
+  },
+  {
+    "document_id": "doc-koel-001",
+    "file_name": "4.-KOEL-COLOURS-COMPLETE-BROCHURE-20250624.pdf",
+    "status": "ok",
+    "pages": 73,
+    "text_length": 52670,
+    "chunks": 44
+  },
+  {
+    "document_id": "doc-vanshi-001",
+    "file_name": "5.-VANSHI-BROCHURE-20241031.pdf",
+    "status": "empty_text",
+    "pages": 4,
+    "text_length": 0,
+    "chunks": 0
+  },
+  {
+    "document_id": "doc-xinyu-001",
+    "file_name": "6.-CATALOGO-XINY.pdf",
+    "status": "empty_text",
+    "pages": 5,
+    "text_length": 0,
+    "chunks": 0
+  },
+  {
+    "document_id": "doc-eg-active-001",
+    "file_name": "7.-EG.pdf",
+    "status": "empty_text",
+    "pages": 8,
+    "text_length": 0,
+    "chunks": 0
+  },
+  {
+    "document_id": "doc-yuking-001",
+    "file_name": "9.-YUKING-BROCHURE-actualizado-20150519.pdf",
+    "status": "empty_text",
+    "pages": 22,
+    "text_length": 0,
+    "chunks": 0
+  },
+  {
+    "document_id": "doc-yuking-002",
+    "file_name": "9.-YUKING-BROCHURE-actualizado-20150519.pdf",
+    "status": "empty_text",
+    "pages": 22,
+    "text_length": 0,
+    "chunks": 0
+  },
+  {
+    "document_id": "doc-clr-001",
+    "file_name": "CLR.pdf",
+    "status": "ok",
+    "pages": 24,
+    "text_length": 49941,
+    "chunks": 41
+  }
+]

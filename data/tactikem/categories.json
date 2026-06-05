@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cosmetica",
+    "name": "Cosmética",
+    "description": "Ingredientes, activos y materias primas para formulaciones cosméticas."
+  },
+  {
+    "id": "farmaceutica",
+    "name": "Farmacéutica",
+    "description": "Materias primas, polímeros y excipientes para aplicaciones farmacéuticas."
+  },
+  {
+    "id": "capilar",
+    "name": "Cuidado capilar",
+    "description": "Ingredientes orientados a tintes, coloración, cuidado y tratamiento del cabello."
+  },
+  {
+    "id": "pigmentos-colorantes",
+    "name": "Pigmentos y colorantes",
+    "description": "Pigmentos, colorantes y materias primas para maquillaje, coloración y tintes."
+  },
+  {
+    "id": "ingredientes-productos",
+    "name": "Ingredientes y productos",
+    "description": "Base documental para extraer información estructurada de ingredientes y productos usados por el chatbot."
+  },
+  {
+    "id": "por-clasificar",
+    "name": "Por clasificar",
+    "description": "Documentos cuya categoría final será confirmada después de extraer el contenido del PDF."
+  }
+]

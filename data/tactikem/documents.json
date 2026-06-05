@@ -1,0 +1,114 @@
+[
+  {
+    "id": "doc-codif-001",
+    "title": "BROCHURE GENERALE CODIF",
+    "manufacturer_id": "codif",
+    "category_id": "cosmetica",
+    "type": "catalogo",
+    "language": "es",
+    "file_name": "1.-BROCHURE-GENERALE-CODIF-SP-20250318.pdf",
+    "file_path": "/Nuestras-representadas/pdfs/1.-BROCHURE-GENERALE-CODIF-SP-20250318.pdf",
+    "local_path": "public/Nuestras-representadas/pdfs/1.-BROCHURE-GENERALE-CODIF-SP-20250318.pdf",
+    "description": "Catálogo general de CODIF."
+  },
+  {
+    "id": "doc-indyk-001",
+    "title": "Flyer INDYK Oils",
+    "manufacturer_id": "indyk",
+    "category_id": "cosmetica",
+    "type": "catalogo",
+    "language": "es",
+    "file_name": "3.-Flyer-INDYK-OILS-20250609.pdf",
+    "file_path": "/Nuestras-representadas/pdfs/3.-Flyer-INDYK-OILS-20250609.pdf",
+    "local_path": "public/Nuestras-representadas/pdfs/3.-Flyer-INDYK-OILS-20250609.pdf",
+    "description": "Catálogo o flyer de INDYK Oils."
+  },
+  {
+    "id": "doc-koel-001",
+    "title": "KOEL Colours Complete Brochure",
+    "manufacturer_id": "koel",
+    "category_id": "pigmentos-colorantes",
+    "type": "catalogo",
+    "language": "en",
+    "file_name": "4.-KOEL-COLOURS-COMPLETE-BROCHURE-20250624.pdf",
+    "file_path": "/Nuestras-representadas/pdfs/4.-KOEL-COLOURS-COMPLETE-BROCHURE-20250624.pdf",
+    "local_path": "public/Nuestras-representadas/pdfs/4.-KOEL-COLOURS-COMPLETE-BROCHURE-20250624.pdf",
+    "description": "Catálogo de KOEL Colours."
+  },
+  {
+    "id": "doc-vanshi-001",
+    "title": "Vanshi Brochure",
+    "manufacturer_id": "vanshi",
+    "category_id": "capilar",
+    "type": "catalogo",
+    "language": "en",
+    "file_name": "5.-VANSHI-BROCHURE-20241031.pdf",
+    "file_path": "/Nuestras-representadas/pdfs/5.-VANSHI-BROCHURE-20241031.pdf",
+    "local_path": "public/Nuestras-representadas/pdfs/5.-VANSHI-BROCHURE-20241031.pdf",
+    "description": "Catálogo de Vanshi Chemicals."
+  },
+  {
+    "id": "doc-xinyu-001",
+    "title": "Catálogo Xinyu",
+    "manufacturer_id": "xinyu",
+    "category_id": "capilar",
+    "type": "catalogo",
+    "language": "en",
+    "file_name": "6.-CATALOGO-XINY.pdf",
+    "file_path": "/Nuestras-representadas/pdfs/6.-CATALOGO-XINY.pdf",
+    "local_path": "public/Nuestras-representadas/pdfs/6.-CATALOGO-XINY.pdf",
+    "description": "Catálogo de Jiangsu Xinyu Bio-Tech."
+  },
+  {
+    "id": "doc-eg-active-001",
+    "title": "EG Active",
+    "manufacturer_id": "eg-active",
+    "category_id": "cosmetica",
+    "type": "catalogo",
+    "language": "en",
+    "file_name": "7.-EG.pdf",
+    "file_path": "/Nuestras-representadas/pdfs/7.-EG.pdf",
+    "local_path": "public/Nuestras-representadas/pdfs/7.-EG.pdf",
+    "description": "Catálogo de EG Active Cosmetic."
+  },
+  {
+    "id": "doc-yuking-001",
+    "title": "Yuking Brochure Cosmética",
+    "manufacturer_id": "yuking",
+    "category_id": "cosmetica",
+    "type": "catalogo",
+    "language": "en",
+    "file_name": "9.-YUKING-BROCHURE-actualizado-20150519.pdf",
+    "file_path": "/Nuestras-representadas/pdfs/9.-YUKING-BROCHURE-actualizado-20150519.pdf",
+    "local_path": "public/Nuestras-representadas/pdfs/9.-YUKING-BROCHURE-actualizado-20150519.pdf",
+    "description": "Catálogo de Yuking usado para la sección cosmética."
+  },
+  {
+    "id": "doc-yuking-002",
+    "title": "Yuking Brochure Farmacéutica",
+    "manufacturer_id": "yuking",
+    "category_id": "farmaceutica",
+    "type": "catalogo",
+    "language": "en",
+    "file_name": "9.-YUKING-BROCHURE-actualizado-20150519.pdf",
+    "file_path": "/Nuestras-representadas/pdfs/9.-YUKING-BROCHURE-actualizado-20150519.pdf",
+    "local_path": "public/Nuestras-representadas/pdfs/9.-YUKING-BROCHURE-actualizado-20150519.pdf",
+    "description": "Mismo catálogo de Yuking usado para la sección farmacéutica."
+  },
+ 
+  {
+  "id": "doc-clr-001",
+  "title": "CLR - Base de ingredientes y productos",
+  "manufacturer_id": "clr",
+  "category_id": "ingredientes-productos",
+  "type": "base_productos",
+  "language": "por-confirmar",
+  "file_name": "CLR.pdf",
+  "file_path": "/Nuestras-representadas/pdfs/CLR.pdf",
+  "local_path": "public/Nuestras-representadas/pdfs/CLR.pdf",
+  "description": "PDF usado como fuente principal para extraer información de ingredientes, productos, INCI, función, aplicación, propiedades, dosis, solubilidad, origen y fabricante.",
+  "extract_for_chatbot": true,
+  "extract_products": true,
+  "has_visual_card": false
+}
+]

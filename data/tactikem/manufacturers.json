@@ -1,0 +1,75 @@
+[
+  {
+    "id": "codif",
+    "name": "CODIF Technologie Naturelle",
+    "country": "Francia",
+    "headquarters": "Saint-Malo, Francia",
+    "sector": ["Cosmética"],
+    "logo": "/Home-principal/Marca-1.png",
+    "catalog_image": "/Nuestras-representadas/Provedor-1.jpg"
+  },
+  {
+    "id": "indyk",
+    "name": "INDYK Oils",
+    "country": "España",
+    "headquarters": "Barcelona, España",
+    "sector": ["Cosmética"],
+    "logo": "/Home-principal/Marca-2.png",
+    "catalog_image": "/Nuestras-representadas/Provedor-2.jpg"
+  },
+  {
+    "id": "koel",
+    "name": "KOEL Colours Private Limited",
+    "country": "India",
+    "headquarters": "India",
+    "sector": ["Cosmética"],
+    "logo": "/Home-principal/Marca-3.png",
+    "catalog_image": "/Nuestras-representadas/Provedor-3.jpg"
+  },
+  {
+    "id": "vanshi",
+    "name": "Vanshi Chemicals Pvt. Ltd.",
+    "country": "India",
+    "headquarters": "India",
+    "sector": ["Cosmética", "Cuidado capilar"],
+    "logo": "/Home-principal/Marca-4.png",
+    "catalog_image": "/Nuestras-representadas/Provedor-4.jpg"
+  },
+  {
+    "id": "xinyu",
+    "name": "Jiangsu Xinyu Bio-Tech Co.",
+    "country": "China",
+    "headquarters": "China",
+    "sector": ["Cosmética", "Cuidado capilar"],
+    "logo": "/Home-principal/Marca-5.png",
+    "catalog_image": "/Nuestras-representadas/Provedor-5.jpg"
+  },
+  {
+    "id": "eg-active",
+    "name": "EG Active Cosmetic",
+    "country": "España",
+    "headquarters": "España",
+    "sector": ["Cosmética"],
+    "logo": "/Home-principal/Marca-6.png",
+    "catalog_image": "/Nuestras-representadas/Provedor-6.jpg"
+  },
+  {
+    "id": "yuking",
+    "name": "Yuking Technologies Co.",
+    "country": "China",
+    "headquarters": "China",
+    "sector": ["Cosmética", "Farmacéutica"],
+    "logo": "/Home-principal/Marca-7.png",
+    "catalog_image_cosmetica": "/Nuestras-representadas/Provedor-7.jpg",
+    "catalog_image_farmaceutica": "/Nuestras-representadas/Provedor-8.jpg"
+  },
+  {
+    "id": "clr",
+    "name": "CLR",
+    "country": "Por confirmar",
+    "headquarters": "Por confirmar",
+    "sector": ["Ingredientes", "Productos"],
+    "source_type": "pdf_only",
+    "notes": "Este registro no se usa como representada visual. Se usa únicamente como fuente documental para extraer ingredientes y productos desde CLR.pdf."
+  }
+]
